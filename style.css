@@ -1,6 +1,15 @@
 @font-face {
-    font-family: 'MyFont';
-    src: url('/fonts/Ingo-Regular.otf') format('opentype');
+    font-family: 'vazir';
+    src: url('./fonts/Vazirmatn-VariableFont_wght.ttf');
+}
+
+@font-face {
+    font-family: 'Inconsolata';
+    src: url('./fonts/Inconsolata-VariableFont_wdth\,wght.ttf');
+}
+@font-face {
+    font-family: 'Vazir-Code';
+    src: url('./fonts/Vazir-Code.woff');
 }
 
 body {
@@ -11,32 +20,20 @@ body {
     margin: 0;
     flex-direction: column;
 
-    background-image: url("/images/background_file.webp");
+    background-image: url("./images/background_file.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
     transform: translateY(-50px);
+
+    color: white;
 }
 
 h1 {
+    font-family: 'vazir';
     font-size: 70px;
     text-align: center;
-    color: white;
-}
-
-b {
-
-    font-family: 'MyFont', sans-serif;
-
-    font-size: 25px;
-    text-align: center;
-    color: white;
-    text-shadow:
-        2px 2px 4px black,
-        0px 0px 10px black,
-        0px 0px 20px black;
-
 }
 
 .profile {
@@ -44,4 +41,55 @@ b {
     border-radius: 50%;
     object-fit: cover;
     border: 2px solid white;
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    gap: 12px;
+}
+
+.hi-emoji {
+    width: 65px;
+}
+
+.bio {
+    width: 45%;
+    background-color: #63e5ff;
+    border-radius: 18px;
+    box-sizing: border-box;
+    padding: 20px 28px 10px 28px;
+    color: black;
+    transform: translateY(30px);
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 12px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    background-color: #900c3f;
+    border-radius: 50%;
+}
+
+.bio-text {
+    font-family: 'Vazir-Code';
+    direction: rtl;
+}
+
+.role {
+    display: flex;
+    align-items: center;
+    font-family: 'Inconsolata';
+    font-size: 18px;
+}
+
+.role span {
+    color: #5B21B6;
 }
