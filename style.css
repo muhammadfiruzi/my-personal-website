@@ -61,7 +61,7 @@ h1 {
     box-sizing: border-box;
     padding: 20px 28px 10px 28px;
     color: black;
-    transform: translateY(30px);
+    transform: translateY(50px);
 }
 
 .status {
