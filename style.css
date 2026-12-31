@@ -98,7 +98,6 @@ h1 {
 .role {
     display: flex;
     align-items: center;
-    font-family: 'Inconsolata';
     font-size: 18px;
 }
 
