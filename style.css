@@ -104,3 +104,11 @@ h1 {
 .role span {
     color: #5B21B6;
 }
+
+.icon {
+    color: inherit;
+}
+
+.phone {
+    font-size: 14px;
+}
