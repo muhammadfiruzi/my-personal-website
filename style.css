@@ -106,9 +106,5 @@ h1 {
 }
 
 .icon {
-    color: inherit;
-}
-
-.phone {
-    font-size: 14px;
+    width: 15px;
 }
